@@ -29,6 +29,10 @@ updates:
     schedule:
       interval: "weekly"
     target-branch: "main"
+    ignore:
+      # TypeScript 7 (the Go port) fails the web check; upgrade it on purpose.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore"
       include: "scope"
