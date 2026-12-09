@@ -15,6 +15,8 @@ rm -rf puzzles/.git
 ls puzzles
 
 cd ../web
+# Cloud's Python image picks Node, not web/.nvmrc; this shows which in the build log.
+node --version
 # vite and typescript are devDependencies, needed even if NODE_ENV=production.
 npm ci --include=dev
 npm run build
