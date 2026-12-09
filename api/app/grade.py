@@ -116,7 +116,7 @@ def next_step(
     masks: list[Mask],
     boards: Boards,
     declared: Container[Desk],
-    fibber: Suspects = Suspects(),  # noqa: B008 (frozen, so safe to share)
+    fibber: Suspects = Suspects(),
 ) -> tuple[Step, set[Desk], int | None]:
     """Everyone forced at the first size and reach that forces anyone, and the
     clue caught lying there, if any; the search stops at the end of that level."""
